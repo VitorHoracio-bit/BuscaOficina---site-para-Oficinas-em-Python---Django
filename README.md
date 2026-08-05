@@ -1,2 +1,2 @@
-# BuscaOficina---site-para-Oficinas-em-Python---Django
+# BuscaOficina - site-para-Oficinas-em-Python-Django
 Desenvolvimento de plataforma web para conexão entre proprietários de veículos e oficinas automotivas utilizando Python e Django. O sistema permite o cadastro de usuários, veículos, problemas mecânicos e imagens dos defeitos, além do gerenciamento de oficinas, incluindo endereço, especialidades e disponibilidade para atender solicitações de reparo.
