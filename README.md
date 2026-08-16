@@ -20,3 +20,5 @@ Tecnologias
 Python • Django • IA • HTML • CSS • Banco de Dados
 
 O projeto busca combinar desenvolvimento web, gerenciamento de dados e inteligência artificial para criar uma experiência mais prática no diagnóstico inicial de problemas automotivos e na descoberta de oficinas especializadas.
+
+LINK DE ACESSO: https://django-parte-3.onrender.com
